@@ -21,11 +21,11 @@ const projectMeta = {
   limacharlie: { group: 'security', stack: 'LimaCharlie' },
   misp: { group: 'security', stack: 'MISP · OSINT' },
   network: { group: 'security', stack: 'Packet Tracer' },
-  construction: { group: 'ai', stack: 'XGBoost · SHAP' },
+  construction: { group: 'ai', stack: 'XGBoost · SHAP', url: 'https://github.com/HectorPeralta12/Dynamic-Cash-Flow-and-Material-Allocation' },
   markov: { group: 'ai', stack: 'Python', url: 'https://github.com/HectorPeralta12/MarkovChain_Axolot_Human', award: true },
   officedb: { group: 'software', stack: 'SQL' },
   chatviewer: { group: 'software', stack: 'JavaFX' },
-  delivery: { group: 'software', stack: 'Java' },
+  delivery: { group: 'software', stack: 'Java', url: 'https://github.com/HectorPeralta12/JavaDelivery' },
 };
 
 const withMeta = (copy) => Object.entries(projectMeta).map(([id, meta]) => ({ id, ...meta, ...copy[id] }));
@@ -69,6 +69,7 @@ export const content = {
         {
           role: 'Freelance developer',
           org: 'Unbox The Love',
+          url: 'https://unboxthelove.cz',
           when: 'Dec 2025 to May 2026',
           place: 'Prague',
           body: 'Built and maintained a production Django and PostgreSQL e-commerce platform with Stripe payments and webhooks. Added end to end checkout tests with Playwright, monitoring with Checkly and heartbeats, Telegram alerts, and scheduled jobs for payments and customer reminders.',
@@ -166,6 +167,7 @@ export const content = {
         {
           role: 'Desarrollador freelance',
           org: 'Unbox The Love',
+          url: 'https://unboxthelove.cz',
           when: 'dic 2025 a may 2026',
           place: 'Praga',
           body: 'Desarrollé y mantuve una plataforma de e-commerce en producción con Django y PostgreSQL, con pagos y webhooks de Stripe. Añadí pruebas end to end del checkout con Playwright, monitoreo con Checkly y heartbeats, alertas por Telegram y tareas programadas para pagos y recordatorios a clientes.',

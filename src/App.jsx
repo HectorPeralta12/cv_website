@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { content } from './content';
 import Header from './components/Header';
 import Bio from './components/Bio';
-import Section, { Row } from './components/Section';
+import Section, { Row, TextLink } from './components/Section';
 import ProjectList from './components/ProjectList';
 import ContactList from './components/ContactList';
 
@@ -60,7 +60,7 @@ function App() {
               <Row
                 key={item.org}
                 title={item.role}
-                sub={item.org}
+                sub={item.url ? <TextLink href={item.url}>{item.org} ↗</TextLink> : item.org}
                 detail={<>{item.when}<br />{item.place}</>}
                 body={item.body}
               />
