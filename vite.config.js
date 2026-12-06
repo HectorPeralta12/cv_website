@@ -6,6 +6,8 @@ import tailwindcss from '@tailwindcss/vite'
 process.env.VITE_BUILD_DATE = new Date().toISOString().slice(0, 10)
 
 export default defineConfig({
+  // Served from https://hectorperalta12.github.io/cv_website/
+  base: '/cv_website/',
   plugins: [
     react(),
     tailwindcss()
